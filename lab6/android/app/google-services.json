@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "259273027347",
+    "firebase_url": "https://bth7-e15ac-default-rtdb.firebaseio.com",
+    "project_id": "bth7-e15ac",
+    "storage_bucket": "bth7-e15ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259273027347:android:2fcb03b78e623fb01874e6",
+        "android_client_info": {
+          "package_name": "com.example.bth7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrW37qKOy0BXwuahDMsy1ZoZxMnTIYS-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259273027347:android:e79c57a144109b621874e6",
+        "android_client_info": {
+          "package_name": "com.example.lab6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrW37qKOy0BXwuahDMsy1ZoZxMnTIYS-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
